@@ -51,7 +51,7 @@ func main() {
 		w.Write([]byte(status))
 	})
 
-	log.Printf("🚀 Servidor escuchando en el puerto %s", port)
+	log.Printf("Servidor escuchando en el puerto %s", port)
 	if err := http.ListenAndServe(":"+port, nil); err != nil {
 		log.Fatal(err)
 	}
