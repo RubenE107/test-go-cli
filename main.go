@@ -42,7 +42,7 @@ func main() {
 
 	// Endpoint principal (Prueba de vida y BD)
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		status := "¡Hola desde tu backend en Go en Atlas!"
+		status := "¡hola desde tu backend en Go en Atlas!"
 		if db != nil {
 			status += "\n\nConectado a la base de datos."
 		} else {
